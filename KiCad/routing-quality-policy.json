@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "default_min_width_mm": 0.22,
+  "net_min_width_mm": {
+    "+5V": 0.3,
+    "+3V3": 0.3
+  },
+  "max_short_neck_mm": 2.0,
+  "max_axis_excursion_mm": 0.35
+}

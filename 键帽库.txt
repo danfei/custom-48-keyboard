@@ -1,0 +1,15 @@
+backspace 28mm 37mm
+tab 28mm
+shift 23mm 32mm 37mm 42mm*2个 52mm
+enter 42mm*2个
+fn 23mm 
+win 23mm
+alt 23mm*2个 28mm*2个
+cmd 23mm*2个 28mm*2个
+ctrl 23mm*2个 28mm*2个 32mm
+caps lock 32mm
+右键按钮 23mm 
+空格 42mm 51mm 56mm 118mm 131mm 132mm
+倒L型回车键*2 上宽28mm 下宽23mm 高度37mm
+竖向回车 高37mm,宽18mm
+\键 28mm

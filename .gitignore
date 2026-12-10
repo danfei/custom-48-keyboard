@@ -1,0 +1,16 @@
+# KiCad local UI state & auto-backups
+KiCad/.history/
+KiCad/*.kicad_prl
+KiCad/*-backups/
+KiCad/*.lck
+KiCad/fp-info-cache
+
+# Reference archive not part of hardware release
+kicad-full-workflow-*.zip
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+__pycache__/
